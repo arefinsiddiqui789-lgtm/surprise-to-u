@@ -91,7 +91,7 @@ export default function BirthdaySurprise() {
             A Special Birthday Surprise
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-xl mx-auto">
-            Prepared with warm wishes, respect, and sincere prayers for your birthday.
+            Prepared with warm wishes, pleasant thoughts, and sincere prayers for your birthday.
           </p>
         </motion.div>
 

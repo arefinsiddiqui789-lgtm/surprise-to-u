@@ -91,8 +91,8 @@ const KEEPSAKES: SisterKeepsake[] = [
     subtitle: "Dignified nature",
     quote: "Carrying yourself with dignity, calm patience, and thoughtful wisdom.",
     message:
-      "I respect how you handle various responsibilities with maturity, composure, and fairness. It is something genuinely admirable in our family.",
-    tag: "Respect",
+      "I truly appreciate how you handle various responsibilities with maturity, composure, and fairness. It is something genuinely admirable in our family.",
+    tag: "Wisdom",
     bgGradient: "from-purple-50 via-pink-50 to-rose-100/70",
     accentColor: "#ff8fab",
     rotate: -3,
@@ -519,7 +519,7 @@ function KeepsakeLightbox({
             &ldquo;{keepsake.quote}&rdquo;
           </blockquote>
 
-          {/* Detailed respectful message */}
+          {/* Detailed thoughtful message */}
           <div className="mt-4 font-serif-elegant text-rose-900/90 text-base sm:text-lg leading-relaxed space-y-3">
             <p>{keepsake.message}</p>
           </div>
@@ -527,7 +527,7 @@ function KeepsakeLightbox({
           {/* Signature flourish */}
           <div className="mt-6 pt-4 border-t border-rose-200/60 flex items-center justify-between">
             <span className="font-script text-rose-500 text-base">
-              with warm wishes &amp; respect
+              with warm wishes &amp; sincere prayers
             </span>
             <div className="flex items-center gap-1.5">
               <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#e63946" />

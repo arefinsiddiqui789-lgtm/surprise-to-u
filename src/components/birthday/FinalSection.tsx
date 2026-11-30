@@ -95,7 +95,7 @@ export default function FinalSection() {
           transition={{ duration: 1 }}
           className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-rose-700 leading-tight"
         >
-          With warm wishes &amp; respect,
+          With warm wishes &amp; sincere prayers,
           <br />
           <span className="text-rose-600">to dear sister,</span>
           <br />

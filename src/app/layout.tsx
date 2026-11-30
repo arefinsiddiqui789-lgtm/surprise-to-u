@@ -36,7 +36,7 @@ const kalam = Kalam({
 export const metadata: Metadata = {
   title: "Happy Birthday, Mushfika Naznin ♡",
   description:
-    "A heartfelt birthday greeting with warm wishes and respect — for dear sister, Mushfika Naznin.",
+    "A heartfelt birthday greeting with warm wishes and prayers — for dear sister, Mushfika Naznin.",
   keywords: ["Happy Birthday", "Mushfika Naznin", "sister", "sister birthday", "birthday card", "best wishes"],
   authors: [{ name: "With best wishes" }],
   icons: {
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Happy Birthday, Mushfika Naznin ♡",
     description:
-      "A heartfelt birthday greeting with warm wishes and respect — for dear sister, Mushfika Naznin.",
+      "A heartfelt birthday greeting with warm wishes and prayers — for dear sister, Mushfika Naznin.",
     type: "website",
   },
 };

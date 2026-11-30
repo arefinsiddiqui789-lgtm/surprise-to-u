@@ -1,6 +1,6 @@
 # Happy Birthday, Mushfika Naznin ♡
 
-A special, respectful birthday wishing website created with warm wishes and prayers for dear sister, Mushfika Naznin.
+A special birthday wishing website created with warm wishes and prayers for dear sister, Mushfika Naznin.
 
 ## ✨ Features
 - **Countdown Intro**: Elegant countdown burst animation leading into the celebration.

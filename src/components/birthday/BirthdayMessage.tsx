@@ -23,7 +23,7 @@ const PARAGRAPHS: { text: string; highlight?: boolean }[] = [
   },
   {
     text:
-      "Thank you for being such a caring and supportive sister. I sincerely appreciate your guidance, your kindness, and the respect and warmth you bring to our family.",
+      "Thank you for being such a caring and supportive sister. I sincerely appreciate your guidance, your kindness, and the happiness and warmth you bring to our family.",
   },
   {
     text:
@@ -36,7 +36,7 @@ const PARAGRAPHS: { text: string; highlight?: boolean }[] = [
 ];
 
 const SIGNATURE_LINES = [
-  { text: "with warm wishes, prayers, and respect,", className: "font-handwriting text-rose-400 text-base sm:text-lg" },
+  { text: "with warm wishes and sincere prayers,", className: "font-handwriting text-rose-400 text-base sm:text-lg" },
   { text: "your sibling", className: "font-display text-3xl sm:text-4xl text-rose-500 mt-1" },
 ];
 
@@ -425,7 +425,7 @@ function EnvelopeOverlay({
                 For Mushfika Naznin
               </p>
               <p className="font-script text-rose-500/70 text-xs sm:text-sm mt-1">
-                a birthday message with warm wishes &amp; respect
+                a birthday message with warm wishes &amp; prayers
               </p>
             </div>
 
