@@ -102,6 +102,27 @@ export default function HeroSection({ revealed = true }: { revealed?: boolean })
 
       {/* Main content */}
       <div className="relative z-10 text-center max-w-4xl mx-auto">
+        {/* Sister portrait in hero */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.85 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.15 }}
+          className="relative mx-auto mb-6 sm:mb-8 w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40"
+        >
+          <div className="w-full h-full rounded-full p-1 sm:p-1.5 bg-gradient-to-tr from-rose-400 via-pink-300 to-rose-200 shadow-[0_15px_35px_-10px_rgba(230,57,70,0.4)]">
+            <div className="w-full h-full rounded-full overflow-hidden border-2 sm:border-[3px] border-white bg-rose-50">
+              <img
+                src="/photos/photo-2.jpg"
+                alt="Mushfika Naznin"
+                className="w-full h-full object-cover object-center"
+              />
+            </div>
+          </div>
+          <div className="absolute -bottom-1 -right-1 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white shadow-md flex items-center justify-center border border-rose-100">
+            <SparkleSVG className="w-4 h-4 animate-sparkle" color="#e63946" />
+          </div>
+        </motion.div>
+
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}

@@ -2,157 +2,74 @@
 
 import { useState, useRef } from "react";
 import { motion, AnimatePresence, useMotionValue, useTransform, useSpring } from "framer-motion";
-import { HeartSVG, SparkleSVG, LeafSVG, PaintDot, LilySVG } from "./decorations";
+import { HeartSVG, SparkleSVG, LeafSVG, PaintDot } from "./decorations";
 
-type SisterKeepsake = {
+type SisterPhoto = {
   id: number;
+  src: string;
   title: string;
-  subtitle: string;
-  quote: string;
-  message: string;
+  caption: string;
+  note: string;
   tag: string;
-  bgGradient: string;
-  accentColor: string;
   rotate: number;
-  span: "tall" | "wide" | "square";
-  tape: "left" | "center" | "right" | "none";
-  sticker: "heart" | "sparkle" | "bow" | "none";
+  tape: "left" | "center" | "right";
+  sticker: "heart" | "sparkle" | "bow";
   stickerColor: string;
 };
 
-const KEEPSAKES: SisterKeepsake[] = [
+const PHOTOS: SisterPhoto[] = [
   {
     id: 1,
-    title: "Kindness & Caring",
-    subtitle: "Gentle nature",
-    quote: "The care and consideration you always show towards everyone in our family.",
-    message:
-      "Thank you for always being considerate, patient, and kind. Your thoughtful nature brings a sense of comfort, warmth, and balance to our home.",
-    tag: "Kindness",
-    bgGradient: "from-rose-100/80 via-pink-50 to-white",
-    accentColor: "#e63946",
-    rotate: -3,
-    span: "square",
+    src: "/photos/photo-1.jpg",
+    title: "Grace & Elegance",
+    caption: "A timeless, elegant portrait",
+    note: "Wishing you confidence, happiness, and peace in every step you take in life.",
+    tag: "Elegance",
+    rotate: -2.5,
     tape: "left",
     sticker: "sparkle",
     stickerColor: "#ff8fab",
   },
   {
     id: 2,
-    title: "Good Cheer & Bright Smiles",
-    subtitle: "Shared memories",
-    quote: "All the cheerful conversations and light-hearted moments we share as a family.",
-    message:
-      "It is always pleasant to sit together, talk, and share light moments. Thank you for bringing warmth, humor, and a pleasant atmosphere into our daily life.",
-    tag: "Good Cheer",
-    bgGradient: "from-pink-100/90 via-rose-50 to-amber-50/40",
-    accentColor: "#ff8fab",
+    src: "/photos/photo-2.jpg",
+    title: "Serenity & Calm",
+    caption: "Gentle and pleasant smile",
+    note: "May your life always be filled with serenity, good health, and quiet contentment.",
+    tag: "Serenity",
     rotate: 2,
-    span: "tall",
     tape: "center",
     sticker: "heart",
     stickerColor: "#e63946",
   },
   {
     id: 3,
-    title: "Guidance & Good Advice",
-    subtitle: "A dependable sister",
-    quote: "Knowing there is someone wise and dependable to talk to when needed.",
-    message:
-      "Your guidance, advice, and calm perspective have always been appreciated. Thank you for your patience and for always listening with care and understanding.",
-    tag: "Guidance",
-    bgGradient: "from-rose-50 via-purple-50/60 to-pink-50",
-    accentColor: "#e63946",
-    rotate: -2,
-    span: "square",
+    src: "/photos/photo-3.jpg",
+    title: "Bright & Cheerful",
+    caption: "Radiant in traditional wear",
+    note: "May your days ahead be as bright, pleasant, and cheerful as your warm smile.",
+    tag: "Brightness",
+    rotate: -1.8,
     tape: "right",
-    sticker: "none",
-    stickerColor: "#ff8fab",
+    sticker: "sparkle",
+    stickerColor: "#e63946",
   },
   {
     id: 4,
-    title: "Encouragement & Support",
-    subtitle: "Always encouraging",
-    quote: "Always offering quiet encouragement and wishing the best for others.",
-    message:
-      "You have always been encouraging of everyone's efforts and goals. Your positive words, support, and goodwill mean a great deal to us.",
-    tag: "Support",
-    bgGradient: "from-amber-50/70 via-rose-50 to-pink-100/60",
-    accentColor: "#e63946",
-    rotate: 3,
-    span: "wide",
-    tape: "left",
-    sticker: "sparkle",
-    stickerColor: "#e63946",
-  },
-  {
-    id: 5,
-    title: "Patience, Grace & Wisdom",
-    subtitle: "Dignified nature",
-    quote: "Carrying yourself with dignity, calm patience, and thoughtful wisdom.",
-    message:
-      "I truly appreciate how you handle various responsibilities with maturity, composure, and fairness. It is something genuinely admirable in our family.",
-    tag: "Wisdom",
-    bgGradient: "from-purple-50 via-pink-50 to-rose-100/70",
-    accentColor: "#ff8fab",
-    rotate: -3,
-    span: "square",
+    src: "/photos/photo-4.jpg",
+    title: "Peaceful Moments",
+    caption: "Enjoying the calm breeze by the water",
+    note: "Praying that every year brings you tranquil days, ease of mind, and good fortune.",
+    tag: "Peace of Mind",
+    rotate: 2.2,
     tape: "center",
-    sticker: "none",
+    sticker: "bow",
     stickerColor: "#ff8fab",
-  },
-  {
-    id: 6,
-    title: "Sincere Appreciation",
-    subtitle: "Grateful for you",
-    quote: "Truly grateful to have you as a sister in our family.",
-    message:
-      "Having a thoughtful and dependable sister like you is a blessing. Thank you for everything you do and the quiet strength you contribute to our lives.",
-    tag: "Appreciation",
-    bgGradient: "from-rose-100/70 via-pink-50 to-rose-50",
-    accentColor: "#e63946",
-    rotate: 2,
-    span: "square",
-    tape: "right",
-    sticker: "heart",
-    stickerColor: "#e63946",
-  },
-  {
-    id: 7,
-    title: "Peace & Good Health",
-    subtitle: "Prayers for your wellbeing",
-    quote: "Praying that every day brings you peace of mind, vitality, and good health.",
-    message:
-      "On your birthday, my sincere prayer for you is lifelong good health, continuous peace of mind, and tranquility in all that you do.",
-    tag: "Wellbeing",
-    bgGradient: "from-yellow-50/80 via-rose-50 to-pink-100/60",
-    accentColor: "#ff8fab",
-    rotate: -2,
-    span: "tall",
-    tape: "left",
-    sticker: "sparkle",
-    stickerColor: "#ff8fab",
-  },
-  {
-    id: 8,
-    title: "Success & Future Blessings",
-    subtitle: "Prayers for the future",
-    quote: "May all your future plans and honest efforts be met with success and ease.",
-    message:
-      "May this new year bring you fulfillment in your endeavours, good opportunities, and peace in your heart. Wishing you all the very best, always.",
-    tag: "Best Wishes",
-    bgGradient: "from-pink-50 via-rose-100/60 to-red-50/50",
-    accentColor: "#e63946",
-    rotate: 3,
-    span: "wide",
-    tape: "center",
-    sticker: "none",
-    stickerColor: "#e63946",
   },
 ];
 
 export default function MemoriesGallery() {
-  const [active, setActive] = useState<SisterKeepsake | null>(null);
+  const [active, setActive] = useState<SisterPhoto | null>(null);
 
   return (
     <section
@@ -164,7 +81,7 @@ export default function MemoriesGallery() {
       }}
     >
       {/* Soft single glow */}
-      <div className="absolute top-1/3 left-1/4 w-72 h-72 rounded-full bg-rose-200/30 blur-3xl" aria-hidden />
+      <div className="absolute top-1/3 left-1/4 w-72 h-72 rounded-full bg-rose-200/30 blur-3xl pointer-events-none" aria-hidden />
 
       {/* Drifting leaves */}
       <div className="absolute top-10 left-2 sm:left-8 w-12 opacity-40 rotate-12 animate-drift">
@@ -174,7 +91,7 @@ export default function MemoriesGallery() {
         <LeafSVG className="w-full h-auto" color="#9bbf85" />
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto">
+      <div className="relative z-10 max-w-6xl mx-auto">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -186,28 +103,28 @@ export default function MemoriesGallery() {
           <div className="inline-flex items-center gap-2 mb-3 px-4 py-1.5 rounded-full bg-white/70 backdrop-blur-sm border border-rose-200">
             <PaintDot color="#e63946" size={8} />
             <span className="font-script text-rose-500 text-base sm:text-lg tracking-wide">
-              thoughtful notes &amp; wishes
+              photo moments &amp; birthday wishes
             </span>
             <PaintDot color="#ff8fab" size={8} />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight">
-            Warm Thoughts &amp; Wishes For
+            Moments &amp; Birthday Wishes For
             <br />
             <span className="text-rose-600">Mushfika Naznin</span>
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            A collection of sincere reflections, good wishes, and prayers for health, peace, and happiness on your birthday.
+            A gallery of beautiful moments, wishing you good health, peace of mind, and continuous happiness.
           </p>
         </motion.div>
 
-        {/* Polaroid scrapbook grid of Keepsake Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 sm:gap-7 md:gap-10">
-          {KEEPSAKES.map((k, i) => (
-            <KeepsakeCard
-              key={k.id}
-              keepsake={k}
+        {/* Polaroid scrapbook grid for the 4 photos */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          {PHOTOS.map((photo, i) => (
+            <PolaroidPhotoCard
+              key={photo.id}
+              photo={photo}
               index={i}
-              onOpen={() => setActive(k)}
+              onOpen={() => setActive(photo)}
             />
           ))}
         </div>
@@ -241,30 +158,22 @@ export default function MemoriesGallery() {
 
       {/* Lightbox modal */}
       <AnimatePresence>
-        {active && <KeepsakeLightbox keepsake={active} onClose={() => setActive(null)} />}
+        {active && <PhotoLightbox photo={active} onClose={() => setActive(null)} />}
       </AnimatePresence>
     </section>
   );
 }
 
-/* ---------- Polaroid Keepsake Card with 3D tilt + aesthetic text layout ---------- */
-function KeepsakeCard({
-  keepsake,
+/* ---------- Polaroid Photo Card with 3D tilt ---------- */
+function PolaroidPhotoCard({
+  photo,
   index,
   onOpen,
 }: {
-  keepsake: SisterKeepsake;
+  photo: SisterPhoto;
   index: number;
   onOpen: () => void;
 }) {
-  const spanClass =
-    keepsake.span === "tall"
-      ? "md:row-span-2 min-h-[340px]"
-      : keepsake.span === "wide"
-      ? "sm:col-span-2 min-h-[260px]"
-      : "min-h-[280px]";
-
-  // 3D tilt on mouse move
   const ref = useRef<HTMLButtonElement | null>(null);
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
@@ -294,30 +203,28 @@ function KeepsakeCard({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 50, rotate: keepsake.rotate * 1.5, scale: 0.9 }}
-      whileInView={{ opacity: 1, y: 0, rotate: keepsake.rotate, scale: 1 }}
+      initial={{ opacity: 0, y: 50, rotate: photo.rotate * 1.5, scale: 0.9 }}
+      whileInView={{ opacity: 1, y: 0, rotate: photo.rotate, scale: 1 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{
         duration: 0.8,
-        delay: index * 0.08,
+        delay: index * 0.1,
         type: "spring",
         bounce: 0.35,
       }}
       style={{ perspective: 1000 }}
-      className={`group relative ${spanClass} flex flex-col`}
+      className="group relative flex flex-col"
     >
       {/* Paper tape decoration on top */}
-      {keepsake.tape !== "none" && (
-        <div
-          className="absolute -top-2.5 z-30 w-14 h-5 bg-rose-200/70 backdrop-blur-sm border-l border-r border-dashed border-rose-300/60 pointer-events-none"
-          style={{
-            left:
-              keepsake.tape === "left" ? "20%" : keepsake.tape === "right" ? "60%" : "42%",
-            transform: `rotate(${keepsake.tape === "left" ? -6 : keepsake.tape === "right" ? 6 : 0}deg)`,
-            boxShadow: "0 2px 5px rgba(0,0,0,0.06)",
-          }}
-        />
-      )}
+      <div
+        className="absolute -top-2.5 z-30 w-14 h-5 bg-rose-200/70 backdrop-blur-sm border-l border-r border-dashed border-rose-300/60 pointer-events-none"
+        style={{
+          left:
+            photo.tape === "left" ? "18%" : photo.tape === "right" ? "62%" : "40%",
+          transform: `rotate(${photo.tape === "left" ? -6 : photo.tape === "right" ? 6 : 0}deg)`,
+          boxShadow: "0 2px 5px rgba(0,0,0,0.06)",
+        }}
+      />
 
       <motion.button
         ref={ref}
@@ -325,7 +232,7 @@ function KeepsakeCard({
         onClick={onOpen}
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
-        aria-label={`View note: ${keepsake.title}`}
+        aria-label={`View photo: ${photo.title}`}
         whileHover={{ y: -8, scale: 1.03, rotate: 0 }}
         whileTap={{ scale: 0.98 }}
         transition={{ type: "spring", stiffness: 280, damping: 18 }}
@@ -335,78 +242,78 @@ function KeepsakeCard({
           transformStyle: "preserve-3d",
           transform: "translateZ(0)",
         }}
-        className="relative w-full h-full flex flex-col justify-between bg-white rounded-xl p-4 sm:p-5 border border-rose-100/80 cursor-pointer shadow-[0_12px_32px_-10px_rgba(90,31,42,0.18)] hover:shadow-[0_24px_50px_-12px_rgba(230,57,70,0.35)] transition-shadow duration-500 text-left"
+        className="relative w-full bg-white rounded-xl p-3 sm:p-3.5 border border-rose-100/90 cursor-pointer shadow-[0_12px_32px_-10px_rgba(90,31,42,0.18)] hover:shadow-[0_24px_50px_-12px_rgba(230,57,70,0.35)] transition-shadow duration-500 text-left"
       >
-        {/* Card inner decorative container */}
-        <div
-          className={`relative w-full h-full flex flex-col justify-between p-4 sm:p-5 rounded-lg bg-gradient-to-br ${keepsake.bgGradient} border border-rose-200/60 overflow-hidden`}
-        >
-          {/* Subtle background lily watermark */}
-          <div className="absolute -bottom-6 -right-6 w-24 sm:w-28 opacity-15 pointer-events-none rotate-12">
-            <LilySVG className="w-full h-auto" primary="#ffd6e0" secondary="#fff" accent="#e63946" />
-          </div>
+        {/* Photo Container */}
+        <div className="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-rose-50 border border-rose-100">
+          <img
+            src={photo.src}
+            alt={photo.title}
+            className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+            loading="lazy"
+          />
 
-          {/* Top card header: badge and number */}
-          <div className="flex items-center justify-between gap-2 z-10">
-            <span className="font-script text-xs sm:text-sm px-2.5 py-0.5 rounded-full bg-white/80 border border-rose-200 text-rose-600 font-medium tracking-wide">
-              {keepsake.tag}
+          {/* Soft vignette overlay */}
+          <div
+            className="absolute inset-0 pointer-events-none"
+            style={{
+              boxShadow: "inset 0 0 35px rgba(0,0,0,0.08)",
+            }}
+          />
+
+          {/* Top tag badge */}
+          <div className="absolute top-2 left-2 z-10">
+            <span className="font-script text-xs px-2.5 py-0.5 rounded-full bg-white/85 backdrop-blur-sm border border-rose-200 text-rose-600 font-medium">
+              {photo.tag}
             </span>
-            <span className="font-title text-rose-300 text-sm font-semibold">
-              #{keepsake.id.toString().padStart(2, "0")}
-            </span>
           </div>
 
-          {/* Center text: Title & Quote */}
-          <div className="my-4 z-10">
-            <h3 className="font-display text-xl sm:text-2xl text-rose-800 leading-snug font-semibold group-hover:text-rose-600 transition-colors">
-              {keepsake.title}
-            </h3>
-            <p className="mt-2 font-handwriting text-rose-900/80 text-base sm:text-lg leading-relaxed italic">
-              &ldquo;{keepsake.quote}&rdquo;
-            </p>
-          </div>
-
-          {/* Bottom card footer: Read more hint */}
-          <div className="flex items-center justify-between pt-2 border-t border-rose-200/50 z-10">
-            <span className="font-script text-rose-500 text-xs sm:text-sm">
-              tap to read note ♡
-            </span>
-            <div className="flex items-center gap-1 text-rose-400">
-              <HeartSVG className="w-3.5 h-3.5" color="#e63946" />
-            </div>
-          </div>
-
-          {/* Top corner stickers */}
-          {keepsake.sticker === "heart" && (
+          {/* Corner sticker */}
+          {photo.sticker === "heart" && (
             <motion.div
               className="absolute -top-1 -right-1 z-20 pointer-events-none"
               animate={{ y: [0, -4, 0], rotate: [0, 8, 0] }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
             >
-              <HeartSVG className="w-5 h-5 sticker-shadow" color={keepsake.stickerColor} withSparkle />
+              <HeartSVG className="w-5 h-5 sticker-shadow" color={photo.stickerColor} withSparkle />
             </motion.div>
           )}
-          {keepsake.sticker === "sparkle" && (
+          {photo.sticker === "sparkle" && (
             <motion.div
               className="absolute -top-1 -right-1 z-20 pointer-events-none"
               animate={{ scale: [0.8, 1.15, 0.8], opacity: [0.7, 1, 0.7] }}
               transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
             >
-              <SparkleSVG className="w-5 h-5 sticker-shadow" color={keepsake.stickerColor} />
+              <SparkleSVG className="w-5 h-5 sticker-shadow" color={photo.stickerColor} />
             </motion.div>
           )}
-          {keepsake.sticker === "bow" && (
+          {photo.sticker === "bow" && (
             <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-7 z-20 pointer-events-none">
-              <BowMiniSVG color={keepsake.stickerColor} />
+              <BowMiniSVG color={photo.stickerColor} />
             </div>
           )}
+        </div>
+
+        {/* Polaroid bottom caption */}
+        <div className="pt-3 pb-1 px-1 text-center">
+          <h3 className="font-display text-lg sm:text-xl text-rose-800 font-semibold group-hover:text-rose-600 transition-colors">
+            {photo.title}
+          </h3>
+          <p className="mt-1 font-handwriting text-rose-900/80 text-sm leading-tight">
+            {photo.caption}
+          </p>
+          <div className="mt-2.5 flex items-center justify-center gap-1.5 text-rose-400">
+            <span className="h-px w-6 bg-rose-200" />
+            <span className="font-script text-xs text-rose-500">tap to view</span>
+            <span className="h-px w-6 bg-rose-200" />
+          </div>
         </div>
       </motion.button>
     </motion.div>
   );
 }
 
-/* ---------- Mini bow SVG for polaroid decoration ---------- */
+/* ---------- Mini bow SVG ---------- */
 function BowMiniSVG({ color }: { color: string }) {
   return (
     <svg viewBox="0 0 80 60" className="w-full h-auto sticker-shadow" aria-hidden>
@@ -420,12 +327,12 @@ function BowMiniSVG({ color }: { color: string }) {
   );
 }
 
-/* ---------- Keepsake Lightbox modal ---------- */
-function KeepsakeLightbox({
-  keepsake,
+/* ---------- Photo Lightbox modal ---------- */
+function PhotoLightbox({
+  photo,
   onClose,
 }: {
-  keepsake: SisterKeepsake;
+  photo: SisterPhoto;
   onClose: () => void;
 }) {
   return (
@@ -437,113 +344,75 @@ function KeepsakeLightbox({
       onClick={onClose}
       className="fixed inset-0 z-[80] flex items-center justify-center px-4 py-8"
       style={{
-        background: "rgba(50, 10, 20, 0.78)",
+        background: "rgba(50, 10, 20, 0.8)",
         backdropFilter: "blur(10px)",
         WebkitBackdropFilter: "blur(10px)",
       }}
       role="dialog"
       aria-modal="true"
-      aria-label="Keepsake close-up"
+      aria-label="Photo view"
     >
-      {/* Close hint */}
-      <motion.div
+      {/* Close button */}
+      <motion.button
+        type="button"
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2 }}
-        className="absolute top-4 right-4 sm:top-6 sm:right-6 flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/20 backdrop-blur text-white text-xs sm:text-sm cursor-pointer"
         onClick={onClose}
+        className="absolute top-4 right-4 sm:top-6 sm:right-6 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur text-white text-xs sm:text-sm cursor-pointer hover:bg-white/30 transition-colors"
       >
         <span className="font-script">tap anywhere to close ✕</span>
-      </motion.div>
+      </motion.button>
 
-      {/* Floating hearts around modal */}
+      {/* Floating hearts */}
       <FloatingLightboxHearts />
 
       <motion.div
-        initial={{ scale: 0.85, y: 30, rotate: -2, opacity: 0 }}
-        animate={{ scale: 1, y: 0, rotate: 0, opacity: 1 }}
+        initial={{ scale: 0.85, y: 30, opacity: 0 }}
+        animate={{ scale: 1, y: 0, opacity: 1 }}
         exit={{ scale: 0.85, opacity: 0, y: 20 }}
         transition={{ duration: 0.5, type: "spring", bounce: 0.35 }}
         onClick={(e) => e.stopPropagation()}
-        className="relative bg-white rounded-2xl p-5 sm:p-8 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.6)] max-w-lg w-full max-h-[88vh] overflow-y-auto border-2 border-rose-200"
+        className="relative bg-white rounded-2xl p-4 sm:p-6 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.6)] max-w-md w-full max-h-[90vh] overflow-y-auto border-2 border-rose-200"
       >
-        {/* Top bow sticker */}
-        <div className="absolute -top-4 left-1/2 -translate-x-1/2 w-12 sm:w-14 z-20">
-          <motion.div
-            animate={{ rotate: [-3, 3, -3] }}
-            transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <BowMiniSVG color="#e63946" />
-          </motion.div>
+        {/* Photo Image */}
+        <div className="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-rose-50 border border-rose-100 shadow-inner">
+          <img
+            src={photo.src}
+            alt={photo.title}
+            className="w-full h-full object-cover object-top"
+          />
         </div>
 
-        {/* Top-corner sparkles */}
-        <motion.div
-          className="absolute top-3 left-3 z-20"
-          animate={{ scale: [0.7, 1, 0.7], opacity: [0.5, 1, 0.5] }}
-          transition={{ duration: 2, repeat: Infinity }}
-        >
-          <SparkleSVG className="w-5 h-5" color="#ff8fab" />
-        </motion.div>
-        <motion.div
-          className="absolute top-3 right-3 z-20"
-          animate={{ scale: [0.7, 1, 0.7], opacity: [0.5, 1, 0.5] }}
-          transition={{ duration: 2.4, repeat: Infinity, delay: 0.4 }}
-        >
-          <SparkleSVG className="w-5 h-5" color="#e63946" />
-        </motion.div>
-
-        {/* Modal content body */}
-        <div className={`p-6 sm:p-7 rounded-xl bg-gradient-to-br ${keepsake.bgGradient} border border-rose-200/80`}>
-          <div className="text-center mb-4">
-            <span className="inline-block px-3 py-1 rounded-full bg-white/90 border border-rose-200 font-script text-sm sm:text-base text-rose-600 font-semibold mb-2">
-              {keepsake.tag} · Note #{keepsake.id}
-            </span>
-            <h3 className="font-display text-2xl sm:text-3xl text-rose-800 leading-tight">
-              {keepsake.title}
-            </h3>
-            <p className="font-script text-rose-400 text-sm sm:text-base mt-1">
-              For my sister, Mushfika Naznin
-            </p>
-          </div>
+        {/* Modal Info Content */}
+        <div className="mt-4 text-center px-2">
+          <span className="inline-block px-3 py-0.5 rounded-full bg-rose-50 border border-rose-200 font-script text-xs sm:text-sm text-rose-600 font-medium mb-1">
+            {photo.tag}
+          </span>
+          <h3 className="font-display text-2xl text-rose-800 leading-tight">
+            {photo.title}
+          </h3>
+          <p className="font-script text-rose-500 text-sm mt-0.5">
+            {photo.caption}
+          </p>
 
           {/* Divider */}
-          <div className="my-4 flex items-center justify-center gap-2">
-            <span className="h-px w-12 bg-rose-300" />
+          <div className="my-3 flex items-center justify-center gap-2">
+            <span className="h-px w-10 bg-rose-300" />
             <HeartSVG className="w-3.5 h-3.5" color="#e63946" />
-            <span className="h-px w-12 bg-rose-300" />
+            <span className="h-px w-10 bg-rose-300" />
           </div>
 
-          {/* Highlight quote */}
-          <blockquote className="my-4 p-4 rounded-lg bg-white/70 border-l-4 border-rose-400 font-handwriting text-rose-900 text-lg sm:text-xl leading-relaxed italic">
-            &ldquo;{keepsake.quote}&rdquo;
-          </blockquote>
+          {/* Note message */}
+          <p className="font-serif-elegant text-rose-900/85 text-base leading-relaxed">
+            {photo.note}
+          </p>
 
-          {/* Detailed thoughtful message */}
-          <div className="mt-4 font-serif-elegant text-rose-900/90 text-base sm:text-lg leading-relaxed space-y-3">
-            <p>{keepsake.message}</p>
+          {/* Footer note */}
+          <div className="mt-4 pt-3 border-t border-rose-200/60 flex items-center justify-between text-xs text-rose-500 font-script">
+            <span>happy birthday, Mushfika Naznin</span>
+            <span>best wishes always ♡</span>
           </div>
-
-          {/* Signature flourish */}
-          <div className="mt-6 pt-4 border-t border-rose-200/60 flex items-center justify-between">
-            <span className="font-script text-rose-500 text-base">
-              with warm wishes &amp; sincere prayers
-            </span>
-            <div className="flex items-center gap-1.5">
-              <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#e63946" />
-              <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#ff8fab" />
-            </div>
-          </div>
-        </div>
-
-        {/* Close button at bottom */}
-        <div className="mt-5 text-center">
-          <button
-            onClick={onClose}
-            className="px-6 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-serif-elegant text-sm font-medium shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all"
-          >
-            Close Note
-          </button>
         </div>
       </motion.div>
     </motion.div>
