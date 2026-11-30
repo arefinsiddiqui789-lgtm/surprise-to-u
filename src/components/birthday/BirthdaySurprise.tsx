@@ -88,10 +88,10 @@ export default function BirthdaySurprise() {
             <Sparkles className="w-4 h-4 text-rose-500" />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight">
-            A Gift, Wrapped Just For You
+            A Special Birthday Surprise
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-xl mx-auto">
-            Carefully tied with love, sealed with a heart, and waiting to be opened.
+            Prepared with warm wishes, respect, and sincere prayers for your birthday.
           </p>
         </motion.div>
 
@@ -237,14 +237,14 @@ export default function BirthdaySurprise() {
                       variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
                       className="font-script text-rose-400 text-lg sm:text-xl mb-2"
                     >
-                      my sweetest wish for you, Mushfika
+                      warm wishes for Mushfika Naznin
                     </motion.div>
 
                     <motion.h3
                       variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
                       className="font-display text-3xl sm:text-4xl md:text-5xl text-rose-500 leading-tight mb-6"
                     >
-                      Happy, Happy Birthday,
+                      Happy Birthday,
                       <br />
                       <span className="text-rose-600">Mushfika Naznin</span>
                     </motion.h3>
@@ -253,19 +253,17 @@ export default function BirthdaySurprise() {
                       variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
                       className="font-script text-rose-900/85 text-xl sm:text-2xl md:text-3xl leading-[1.8] mb-5"
                     >
-                      I hope this year brings you everything soft and everything bright — mornings
-                      that feel like sunbeams, countless reasons to smile, people who cherish you as the
-                      treasure you are, and a heart that is always overflowing with joy.
+                      May this birthday bring you abundant peace, good health, and contentment.
+                      Wishing you a year ahead filled with pleasant days and happiness in every aspect of life.
                     </motion.p>
 
                     <motion.p
                       variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
                       className="font-script text-rose-900/85 text-xl sm:text-2xl md:text-3xl leading-[1.8] mb-5"
                     >
-                      I pray that every dream you hold close to your heart comes true, and that all your
-                      days ahead are blessed with peace, success, and good health. Thank you for being the
-                      most wonderful sister. Whenever you need a hand to hold or someone to cheer you on,
-                      I will always be right here by your side.
+                      I sincerely pray that all your honest goals and efforts are met with success,
+                      and that you remain blessed with good health, peace of mind, and prosperity.
+                      Thank you for your care, guidance, and kindness as our sister.
                     </motion.p>
 
                     <motion.div

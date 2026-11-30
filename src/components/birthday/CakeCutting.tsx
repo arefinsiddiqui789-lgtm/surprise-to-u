@@ -54,15 +54,17 @@ export default function CakeCutting() {
           <div className="inline-flex items-center gap-2 mb-3 px-4 py-1.5 rounded-full bg-white/70 backdrop-blur-sm border border-rose-200">
             <PaintDot color="#e63946" size={8} />
             <span className="font-script text-rose-500 text-base sm:text-lg tracking-wide">
-              make a wish &amp; celebrate together
+              birthday celebration
             </span>
             <PaintDot color="#ff8fab" size={8} />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight">
-            Make a Wish, Dearest Sister
+            Birthday Celebration For
+            <br />
+            <span className="text-rose-600">Mushfika Naznin</span>
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            Close your eyes, make your deepest wish, and blow out the candles — this whole celebration, every prayer, and all the sweetness in the world is for you, Mushfika Naznin.
+            Wishing a very happy birthday to dear sister Mushfika Naznin. May this year be filled with good health, peace of mind, and continuous happiness.
           </p>
         </motion.div>
 
@@ -99,7 +101,7 @@ export default function CakeCutting() {
                       exit={{ opacity: 0, scale: 0.9 }}
                       className="my-3 px-4 py-2.5 rounded-full bg-rose-500/10 border border-rose-300 text-rose-700 font-script text-base sm:text-lg"
                     >
-                      ✨ Your wish is sent to the stars, Mushfika! May all your prayers come true! ✨
+                      ✨ Wishing you a blessed, healthy, and happy birthday, Mushfika Naznin! ✨
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -137,7 +139,7 @@ export default function CakeCutting() {
                     ? "tap the button above to blow the candles"
                     : !cakeCut
                     ? "now tap to cut your birthday cake slice!"
-                    : "delicious! happy birthday sweet sister ♡"}
+                    : "happy birthday, dear sister ♡"}
                 </p>
               </div>
             </div>

@@ -23,12 +23,12 @@ type SisterKeepsake = {
 const KEEPSAKES: SisterKeepsake[] = [
   {
     id: 1,
-    title: "Warmest Heart & Kindest Soul",
-    subtitle: "Your gentle presence",
-    quote: "The way you care for everyone around you makes the world so much softer.",
+    title: "Kindness & Caring",
+    subtitle: "Gentle nature",
+    quote: "The care and consideration you always show towards everyone in our family.",
     message:
-      "From the little things you do without asking to the warmth you bring into every conversation, your kindness is truly unmatched. Thank you for having the biggest, most compassionate heart.",
-    tag: "Pure Kindness",
+      "Thank you for always being considerate, patient, and kind. Your thoughtful nature brings a sense of comfort, warmth, and balance to our home.",
+    tag: "Kindness",
     bgGradient: "from-rose-100/80 via-pink-50 to-white",
     accentColor: "#e63946",
     rotate: -3,
@@ -39,12 +39,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 2,
-    title: "Endless Laughter & Joy",
-    subtitle: "Inside jokes only we get",
-    quote: "Our silly laughter and secrets that nobody else in the world will ever understand.",
+    title: "Good Cheer & Bright Smiles",
+    subtitle: "Shared memories",
+    quote: "All the cheerful conversations and light-hearted moments we share as a family.",
     message:
-      "Some of the absolute best memories of my entire life are just you and me laughing until our stomachs hurt over the simplest, silliest things. Having a sister like you makes life a continuous adventure.",
-    tag: "Unforgettable",
+      "It is always pleasant to sit together, talk, and share light moments. Thank you for bringing warmth, humor, and a pleasant atmosphere into our daily life.",
+    tag: "Good Cheer",
     bgGradient: "from-pink-100/90 via-rose-50 to-amber-50/40",
     accentColor: "#ff8fab",
     rotate: 2,
@@ -55,12 +55,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 3,
-    title: "My Forever Safe Space",
-    subtitle: "Always a comforting embrace",
-    quote: "No matter how stormy life gets, talking to you instantly brings peace to my heart.",
+    title: "Guidance & Good Advice",
+    subtitle: "A dependable sister",
+    quote: "Knowing there is someone wise and dependable to talk to when needed.",
     message:
-      "You are the person I know I can always count on without hesitation. You listen without judgment, encourage without pause, and understand me even when I cannot find the right words.",
-    tag: "Comfort & Peace",
+      "Your guidance, advice, and calm perspective have always been appreciated. Thank you for your patience and for always listening with care and understanding.",
+    tag: "Guidance",
     bgGradient: "from-rose-50 via-purple-50/60 to-pink-50",
     accentColor: "#e63946",
     rotate: -2,
@@ -71,12 +71,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 4,
-    title: "My Constant Cheerleader",
-    subtitle: "Believing in me always",
-    quote: "Always celebrating my smallest wins and lifting my spirits when I doubt myself.",
+    title: "Encouragement & Support",
+    subtitle: "Always encouraging",
+    quote: "Always offering quiet encouragement and wishing the best for others.",
     message:
-      "Having you by my side makes me feel like I can conquer anything. You have always been my biggest supporter, reminding me of my worth and cheering me forward with genuine love.",
-    tag: "Unconditional Love",
+      "You have always been encouraging of everyone's efforts and goals. Your positive words, support, and goodwill mean a great deal to us.",
+    tag: "Support",
     bgGradient: "from-amber-50/70 via-rose-50 to-pink-100/60",
     accentColor: "#e63946",
     rotate: 3,
@@ -87,12 +87,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 5,
-    title: "Grace, Strength & Wisdom",
-    subtitle: "A sister to look up to",
-    quote: "I admire your gentle resilience and the beauty you carry in your mind and soul.",
+    title: "Patience, Grace & Wisdom",
+    subtitle: "Dignified nature",
+    quote: "Carrying yourself with dignity, calm patience, and thoughtful wisdom.",
     message:
-      "You face every chapter of life with remarkable poise, strength, and integrity. Seeing you grow and flourish into such a remarkable woman fills my heart with endless pride.",
-    tag: "Pure Inspiration",
+      "I respect how you handle various responsibilities with maturity, composure, and fairness. It is something genuinely admirable in our family.",
+    tag: "Respect",
     bgGradient: "from-purple-50 via-pink-50 to-rose-100/70",
     accentColor: "#ff8fab",
     rotate: -3,
@@ -103,12 +103,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 6,
-    title: "Sweetest Blessing In My Life",
-    subtitle: "Gifted by destiny",
-    quote: "Out of all the billions of people in the world, I got you as my sister.",
+    title: "Sincere Appreciation",
+    subtitle: "Grateful for you",
+    quote: "Truly grateful to have you as a sister in our family.",
     message:
-      "There is no greater treasure than having a sister who doubles as your best friend, confidante, and partner in crime. I thank God every single day that you are my sister, Mushfika Naznin.",
-    tag: "Treasured Forever",
+      "Having a thoughtful and dependable sister like you is a blessing. Thank you for everything you do and the quiet strength you contribute to our lives.",
+    tag: "Appreciation",
     bgGradient: "from-rose-100/70 via-pink-50 to-rose-50",
     accentColor: "#e63946",
     rotate: 2,
@@ -119,12 +119,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 7,
-    title: "The Brightest Sunshine",
-    subtitle: "Lighting up every room",
-    quote: "Your lovely smile and warm energy turn ordinary days into pure golden sunshine.",
+    title: "Peace & Good Health",
+    subtitle: "Prayers for your wellbeing",
+    quote: "Praying that every day brings you peace of mind, vitality, and good health.",
     message:
-      "Your positive spirit, glowing laughter, and sweet heart radiate so effortlessly. Whenever you are around, everything feels lighter, warmer, and full of hope.",
-    tag: "Pure Sunshine",
+      "On your birthday, my sincere prayer for you is lifelong good health, continuous peace of mind, and tranquility in all that you do.",
+    tag: "Wellbeing",
     bgGradient: "from-yellow-50/80 via-rose-50 to-pink-100/60",
     accentColor: "#ff8fab",
     rotate: -2,
@@ -135,12 +135,12 @@ const KEEPSAKES: SisterKeepsake[] = [
   },
   {
     id: 8,
-    title: "Sisters by Heart, Forever",
-    subtitle: "An unbreakable bond",
-    quote: "No matter how fast time flies or where life takes us, we will always be together.",
+    title: "Success & Future Blessings",
+    subtitle: "Prayers for the future",
+    quote: "May all your future plans and honest efforts be met with success and ease.",
     message:
-      "The bond between sisters is made of shared roots, shared laughter, and unconditional loyalty. Today, on your birthday, I promise to always stand by your side and love you endlessly.",
-    tag: "Forever & Always",
+      "May this new year bring you fulfillment in your endeavours, good opportunities, and peace in your heart. Wishing you all the very best, always.",
+    tag: "Best Wishes",
     bgGradient: "from-pink-50 via-rose-100/60 to-red-50/50",
     accentColor: "#e63946",
     rotate: 3,
@@ -186,17 +186,17 @@ export default function MemoriesGallery() {
           <div className="inline-flex items-center gap-2 mb-3 px-4 py-1.5 rounded-full bg-white/70 backdrop-blur-sm border border-rose-200">
             <PaintDot color="#e63946" size={8} />
             <span className="font-script text-rose-500 text-base sm:text-lg tracking-wide">
-              keepsakes &amp; little reasons of love
+              thoughtful notes &amp; wishes
             </span>
             <PaintDot color="#ff8fab" size={8} />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight">
-            Reasons Why You Are The
+            Warm Thoughts &amp; Wishes For
             <br />
-            <span className="text-rose-600">World&apos;s Best Sister</span>
+            <span className="text-rose-600">Mushfika Naznin</span>
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            A little scrapbook of cherished feelings, endless gratitude, and all the reasons having you as my sister is the sweetest blessing in the universe.
+            A collection of sincere reflections, good wishes, and prayers for health, peace, and happiness on your birthday.
           </p>
         </motion.div>
 
@@ -222,7 +222,7 @@ export default function MemoriesGallery() {
         >
           <HeartSVG className="w-3.5 h-3.5 animate-pulse-soft" color="#e63946" />
           <span className="font-script text-rose-500/80 text-sm sm:text-base">
-            every single reason is just for you, Mushfika Naznin
+            wishing you good health, peace, and happiness, Mushfika Naznin
           </span>
           <HeartSVG className="w-3.5 h-3.5 animate-pulse-soft" color="#ff8fab" />
         </motion.div>
@@ -235,7 +235,7 @@ export default function MemoriesGallery() {
           transition={{ duration: 1, delay: 0.5 }}
           className="text-center mt-10 font-script text-rose-400/70 text-sm sm:text-base"
         >
-          keep scrolling, there&apos;s more waiting for you
+          keep scrolling to see more
         </motion.p>
       </div>
 
@@ -325,7 +325,7 @@ function KeepsakeCard({
         onClick={onOpen}
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
-        aria-label={`View keepsake: ${keepsake.title}`}
+        aria-label={`View note: ${keepsake.title}`}
         whileHover={{ y: -8, scale: 1.03, rotate: 0 }}
         whileTap={{ scale: 0.98 }}
         transition={{ type: "spring", stiffness: 280, damping: 18 }}
@@ -420,7 +420,7 @@ function BowMiniSVG({ color }: { color: string }) {
   );
 }
 
-/* ---------- Keepsake Lightbox modal (Zero external images!) ---------- */
+/* ---------- Keepsake Lightbox modal ---------- */
 function KeepsakeLightbox({
   keepsake,
   onClose,
@@ -497,7 +497,7 @@ function KeepsakeLightbox({
         <div className={`p-6 sm:p-7 rounded-xl bg-gradient-to-br ${keepsake.bgGradient} border border-rose-200/80`}>
           <div className="text-center mb-4">
             <span className="inline-block px-3 py-1 rounded-full bg-white/90 border border-rose-200 font-script text-sm sm:text-base text-rose-600 font-semibold mb-2">
-              {keepsake.tag} · Reason #{keepsake.id}
+              {keepsake.tag} · Note #{keepsake.id}
             </span>
             <h3 className="font-display text-2xl sm:text-3xl text-rose-800 leading-tight">
               {keepsake.title}
@@ -519,7 +519,7 @@ function KeepsakeLightbox({
             &ldquo;{keepsake.quote}&rdquo;
           </blockquote>
 
-          {/* Detailed loving message */}
+          {/* Detailed respectful message */}
           <div className="mt-4 font-serif-elegant text-rose-900/90 text-base sm:text-lg leading-relaxed space-y-3">
             <p>{keepsake.message}</p>
           </div>
@@ -527,7 +527,7 @@ function KeepsakeLightbox({
           {/* Signature flourish */}
           <div className="mt-6 pt-4 border-t border-rose-200/60 flex items-center justify-between">
             <span className="font-script text-rose-500 text-base">
-              with endless love ♡
+              with warm wishes &amp; respect
             </span>
             <div className="flex items-center gap-1.5">
               <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#e63946" />
@@ -542,7 +542,7 @@ function KeepsakeLightbox({
             onClick={onClose}
             className="px-6 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-serif-elegant text-sm font-medium shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all"
           >
-            Close Note ♡
+            Close Note
           </button>
         </div>
       </motion.div>

@@ -136,7 +136,7 @@ export default function HeroSection({ revealed = true }: { revealed?: boolean })
           transition={{ duration: 1, delay: 0.8 }}
           className="font-serif-elegant italic mt-6 text-lg sm:text-xl md:text-2xl text-rose-900/80 max-w-2xl mx-auto leading-relaxed"
         >
-          To my wonderful sister, the brightest light, warmest heart, and sweetest blessing in my life.
+          Wishing a very happy, healthy, and blessed birthday to my dear sister, Mushfika Naznin.
         </motion.p>
 
         <motion.div
@@ -150,7 +150,7 @@ export default function HeroSection({ revealed = true }: { revealed?: boolean })
             className="group relative inline-flex items-center gap-3 px-7 sm:px-9 py-4 sm:py-5 rounded-full bg-gradient-to-r from-rose-500 via-rose-400 to-pink-400 text-white font-serif-elegant text-base sm:text-lg font-medium shadow-[0_15px_40px_-10px_rgba(230,57,70,0.6)] hover:shadow-[0_20px_50px_-10px_rgba(230,57,70,0.7)] hover:-translate-y-1 transition-all duration-300 active:translate-y-0"
           >
             <HeartSVG className="w-4 h-4 group-hover:scale-125 transition-transform" color="#fff" />
-            <span>A Sister&apos;s Birthday Surprise</span>
+            <span>View Birthday Wishes</span>
             <span className="text-rose-200">♡</span>
             <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-white/30 backdrop-blur flex items-center justify-center animate-pulse-soft">
               <SparkleSVG className="w-3 h-3" color="#fff" />

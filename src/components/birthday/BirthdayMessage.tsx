@@ -19,25 +19,25 @@ import { HeartSVG, LilySVG, SparkleSVG, LeafSVG } from "./decorations";
 const PARAGRAPHS: { text: string; highlight?: boolean }[] = [
   {
     text:
-      "Happy birthday, my wonderful sister. Today the world feels a little softer, warmer, and so much brighter — all because it's the day you came into it.",
+      "Happy birthday, dear sister. Today is a special day, and I would like to wish you a very happy and blessed birthday.",
   },
   {
     text:
-      "Having you as my sister is one of life's greatest gifts. From the countless laughs we've shared to the quiet comfort of always knowing you have my back, you make every ordinary day feel special.",
+      "Thank you for being such a caring and supportive sister. I sincerely appreciate your guidance, your kindness, and the respect and warmth you bring to our family.",
   },
   {
     text:
-      "May this year bring you boundless happiness, peace in your heart, success in all your dreams, and all the love you so generously give to everyone around you.",
+      "May this coming year bring you good health, peace of mind, happiness, and success in everything you do. May all your prayers and honest efforts be fulfilled.",
   },
   {
-    text: "Happy birthday, Mushfika Naznin. You will always be cherished, today and forever.",
+    text: "Happy birthday, Mushfika Naznin. Wishing you good health, prosperity, and joy always.",
     highlight: true,
   },
 ];
 
 const SIGNATURE_LINES = [
-  { text: "with all my love and prayers,", className: "font-handwriting text-rose-400 text-base sm:text-lg" },
-  { text: "your loving sibling", className: "font-display text-3xl sm:text-4xl text-rose-500 mt-1" },
+  { text: "with warm wishes, prayers, and respect,", className: "font-handwriting text-rose-400 text-base sm:text-lg" },
+  { text: "your sibling", className: "font-display text-3xl sm:text-4xl text-rose-500 mt-1" },
 ];
 
 export default function BirthdayMessage() {
@@ -108,12 +108,12 @@ export default function BirthdayMessage() {
           <div className="flex items-center justify-center gap-3 mb-3">
             <HeartSVG className="w-4 h-4" color="#e63946" />
             <span className="font-script text-rose-400 text-xl sm:text-2xl tracking-wide">
-              a letter, just for you
+              a birthday message for you
             </span>
             <HeartSVG className="w-4 h-4" color="#e63946" />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight">
-            To My Dearest Sister,
+            Birthday Wishes For
             <br />
             <span className="text-rose-600">Mushfika Naznin</span>
           </h2>
@@ -205,7 +205,7 @@ export default function BirthdayMessage() {
                         className="inline-flex items-center gap-1 mt-2 text-rose-400"
                       >
                         <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#e63946" />
-                        <span className="font-script text-xl">sisters forever</span>
+                        <span className="font-script text-xl">best wishes always</span>
                         <HeartSVG className="w-4 h-4 animate-pulse-soft" color="#e63946" />
                       </motion.div>
                     )}
@@ -425,7 +425,7 @@ function EnvelopeOverlay({
                 For Mushfika Naznin
               </p>
               <p className="font-script text-rose-500/70 text-xs sm:text-sm mt-1">
-                a sister&apos;s letter, sealed with love
+                a birthday message with warm wishes &amp; respect
               </p>
             </div>
 

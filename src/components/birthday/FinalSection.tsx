@@ -95,9 +95,9 @@ export default function FinalSection() {
           transition={{ duration: 1 }}
           className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-rose-700 leading-tight"
         >
-          With all my love,
+          With warm wishes &amp; respect,
           <br />
-          <span className="text-rose-600">to my sweetest sister,</span>
+          <span className="text-rose-600">to dear sister,</span>
           <br />
           <span className="text-rose-500">Mushfika Naznin</span>
         </motion.h2>
@@ -109,7 +109,7 @@ export default function FinalSection() {
           transition={{ duration: 1, delay: 0.4 }}
           className="mt-8 font-script text-rose-700/90 text-xl sm:text-2xl md:text-3xl leading-relaxed"
         >
-          with all the love, happiness, and blessings in the world.
+          with prayers for your continuous health, happiness, and peace.
         </motion.p>
 
         {/* Tiny tagline */}
@@ -159,7 +159,7 @@ export default function FinalSection() {
           transition={{ duration: 1, delay: 1.2 }}
           className="mt-12 font-serif-elegant italic text-rose-600/70 text-xs sm:text-sm tracking-wider"
         >
-          handcrafted with paper, warmth, lilies &amp; love · for mushfika naznin, always
+          wishing you good health, peace &amp; happiness · for mushfika naznin, always
         </motion.p>
       </div>
     </footer>

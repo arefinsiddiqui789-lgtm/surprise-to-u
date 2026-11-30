@@ -17,57 +17,57 @@ const COLORS: Color[] = [
     id: "rose",
     name: "Rose Pink",
     hex: "#ff8fab",
-    vibe: "for love",
-    wish: "May your heart always know it is loved — softly, loudly, and everything in between.",
+    vibe: "for contentment",
+    wish: "May your heart always be at peace, content, and blessed with quiet happiness.",
   },
   {
     id: "crimson",
     name: "Crimson Red",
     hex: "#e63946",
-    vibe: "for courage",
-    wish: "May you always have the courage to chase the things that set your soul on fire.",
+    vibe: "for health & strength",
+    wish: "May you always be blessed with good health, vitality, and strength in everything you undertake.",
   },
   {
     id: "blush",
     name: "Baby Pink",
     hex: "#ffd6e0",
-    vibe: "for gentleness",
-    wish: "May your days be gentle, your nights be warm, and your heart be kind to itself.",
+    vibe: "for calmness",
+    wish: "May your days be peaceful, calm, and filled with ease and dignity.",
   },
   {
     id: "peach",
     name: "Soft Peach",
     hex: "#ffd9c0",
-    vibe: "for warmth",
-    wish: "May every room you walk into feel a little warmer because you are in it.",
+    vibe: "for comfort",
+    wish: "May your life and home always be filled with warmth, comfort, and harmony.",
   },
   {
     id: "lavender",
     name: "Lavender",
     hex: "#e6e0fa",
-    vibe: "for dreams",
-    wish: "May your dreams stay big, your nights stay dreamy, and your mornings stay hopeful.",
+    vibe: "for success",
+    wish: "May all your honest efforts, plans, and goals be rewarded with success and fulfillment.",
   },
   {
     id: "mint",
     name: "Mint",
     hex: "#d5f5e3",
     vibe: "for peace",
-    wish: "May peace find you in the quiet moments, the loud ones, and everywhere in between.",
+    wish: "May peace of mind, clarity, and serenity stay with you in every chapter of life.",
   },
   {
     id: "butter",
     name: "Butter Yellow",
     hex: "#fff3b0",
-    vibe: "for sunshine",
-    wish: "May you always find a little sunshine, even on the cloudiest of days.",
+    vibe: "for brightness",
+    wish: "May your days ahead be bright, pleasant, and filled with cheerful moments.",
   },
   {
     id: "sky",
     name: "Soft Sky",
     hex: "#d6eaf8",
-    vibe: "for freedom",
-    wish: "May you always feel free — to grow, to change, to bloom in your own beautiful way.",
+    vibe: "for blessings",
+    wish: "May God grant you long life, good health, and abundant blessings in all areas.",
   },
 ];
 
@@ -122,16 +122,16 @@ export default function ArtistsCorner() {
         >
           <div className="flex items-center justify-center gap-3 mb-3">
             <PaintDot color="#e63946" size={10} />
-            <span className="font-script text-rose-400 text-xl sm:text-2xl">a sister&apos;s palette of wishes</span>
+            <span className="font-script text-rose-400 text-xl sm:text-2xl">colourful birthday wishes</span>
             <PaintDot color="#ff8fab" size={10} />
           </div>
           <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-rose-500 leading-tight max-w-3xl mx-auto">
-            A World Full of Colours,
+            Thoughtful Wishes For
             <br />
-            <span className="text-rose-600">Specially For Mushfika</span>
+            <span className="text-rose-600">Mushfika Naznin</span>
           </h2>
           <p className="mt-6 font-serif-elegant italic text-rose-900/70 text-base sm:text-lg md:text-xl max-w-2xl mx-auto">
-            Every shade tells a story, and every hue carries a heartfelt prayer and wish for my wonderful sister.
+            Every colour represents a thoughtful prayer and sincere wish for you on your birthday.
           </p>
         </motion.div>
 
